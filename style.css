@@ -1,0 +1,154 @@
+
+/* General page styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #18082B, #3B1764, #24113D);
+    color: #FFFFFF;
+    min-height: 100vh;
+}
+
+/* Main container */
+
+.container {
+    width: 90%;
+    max-width: 650px;
+    margin: 50px auto;
+}
+
+/* Header */
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #D8B4FE;
+    font-size: 32px;
+}
+
+header p {
+    color: #C4A5E8;
+}
+
+/* Payment card */
+
+.payment-card {
+    background: rgba(56, 32, 84, 0.95);
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #70449A;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+}
+
+.payment-card h2 {
+    text-align: center;
+    color: #E9D5FF;
+    margin-bottom: 25px;
+}
+
+/* Form */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    color: #E9D5FF;
+    font-weight: bold;
+}
+
+input {
+    padding: 13px;
+    border: 1px solid #8055A8;
+    border-radius: 8px;
+    background: #4B3266;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #C084FC;
+    box-shadow: 0 0 5px #A855F7;
+}
+
+input::placeholder {
+    color: #C4A5E8;
+}
+
+/* Button */
+
+button {
+    margin-top: 15px;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #A855F7;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #9333EA;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Result message */
+
+#result {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.success {
+    color: #86EFAC;
+}
+
+.error {
+    color: #FCA5A5;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #C4A5E8;
+    font-size: 13px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 500px) {
+    .container {
+        margin: 25px auto;
+    }
+
+    .payment-card {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}

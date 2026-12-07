@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Payment Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Payment Dashboard</h1>
+            <p>Student Payment Webhook System</p>
+        </header>
+
+        <main class="payment-card">
+
+            <h2>Send Payment Notification</h2>
+
+            <form id="paymentForm">
+
+                <label for="student">Student Name</label>
+                <input
+                    type="text"
+                    id="student"
+                    placeholder="Enter student name"
+                    required
+                >
+
+                <label for="course">Course Name</label>
+                <input
+                    type="text"
+                    id="course"
+                    placeholder="Enter course name"
+                    required
+                >
+
+                <label for="amount">Payment Amount (₹)</label>
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter amount"
+                    min="1"
+                    required
+                >
+
+                <button type="submit" id="sendButton">
+                    Send Notification
+                </button>
+
+            </form>
+            <section class="activity">
+    <h2>Webhook Activity</h2>
+    <div id="webhookData">
+        <p>No payment notifications received yet.</p>
+    </div>
+</section>
+
+            <div id="result"></div>
+
+        </main>
+
+        <footer>
+            <p>Powered by Python Webhook</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
